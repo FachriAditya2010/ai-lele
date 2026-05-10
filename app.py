@@ -4,7 +4,22 @@ from __future__ import annotations
 
 import pandas as pd
 import streamlit as st
+st.set_page_config(
+    page_title="LeleAI SmartFarm",
+    layout="wide",
+    initial_sidebar_state="expanded",
+    menu_items=None
+)
 
+hide_streamlit_style = """
+<style>
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {visibility: hidden;}
+</style>
+"""
+
+st.markdown(hide_streamlit_style, unsafe_allow_html=True)
 from src.charts import growth_chart
 from src.database import get_db_session
 from src.queries import estimate_biomass_kg, latest_growth, load_batch, survival_rate_pct
