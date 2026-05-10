@@ -1,0 +1,1 @@
+"""LeleAI SmartFarm — core package."""
